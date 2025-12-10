@@ -37,6 +37,37 @@ TARGET_SCREEN_WIDTH := 1080
 # NFC
 TARGET_HAVE_SEC_NFC := true
 
+# AxionAOSP flags
+TARGET_ENABLE_BLUR := true
+TARGET_INCLUDE_VIPERFX := true
+TARGET_INCLUDES_LOS_PREBUILTS := false
+
+# Devicr Props
+AXION_CAMERA_REAR_INFO := 64,12,5
+AXION_CAMERA_FRONT_INFO := 32
+AXION_MAINTAINER := alvesdevz
+AXION_PROCESSOR := Snapdragon_778G
+
+BYPASS_CHARGE_SUPPORTED ?= false
+
+PERF_GOV_SUPPORTED := false
+PERF_DEFAULT_GOV := schedutil
+PERF_ANIM_OVERRIDE := false
+
+GPU_FREQS_PATH := /sys/class/kgsl/kgsl-3d0/devfreq/available_frequencies
+GPU_MIN_FREQ_PATH := /sys/class/kgsl/kgsl-3d0/min_freq
+
+HBM_SUPPORTED := false
+HBM_NODE := /sys/class/backlight/panel0-backlight/hbm_mode
+
+TORCH_STR_SUPPORTED := false
+
+TARGET_NEEDS_DOZE_FIX := false
+
+TARGET_USES_USLMK := false
+
+TARGET_IS_LOW_RAM ?= false
+
 ## Device identifier. This must come after all inclusions
 PRODUCT_NAME := lineage_m52xq
 PRODUCT_DEVICE := m52xq

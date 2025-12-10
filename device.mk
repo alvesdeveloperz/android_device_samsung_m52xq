@@ -28,6 +28,9 @@ $(call inherit-product, device/samsung/sm7325-common/common.mk)
 # call the proprietary setup
 $(call inherit-product, vendor/samsung/m52xq/m52xq-vendor.mk)
 
+# call ViperFx
+$(call inherit-product, packages/apps/ViPER4AndroidFX/config.mk)
+
 # Init files
 PRODUCT_PACKAGES += \
     init.m52xq.rc
