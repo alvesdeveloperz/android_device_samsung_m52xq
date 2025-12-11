@@ -37,6 +37,24 @@ TARGET_SCREEN_WIDTH := 1080
 # NFC
 TARGET_HAVE_SEC_NFC := true
 
+# Avium-UI/flags
+AVIUM_BUILDTYPE := Unofficial
+AVIUM_VERSION_APPEND_TIME_OF_DAY := true
+
+# GMS
+WITH_GMS ?= false
+# TARGET_GMS_TYPE has three options: FULL, MINI and PICO
+# If WITH_GMS is true and TARGET_GMS_TYPE is not set, it will default to MINI
+TARGET_GMS_TYPE ?= MINI
+
+# LatinIMEGooglePrebuilt
+# If WITH_GMS is true, TARGET_INCLUDE_GOOGLEIME and TARGET_GOOGLEIME_OVERRIDE_IME will be forced to true
+TARGET_INCLUDE_GOOGLEIME ?= true
+TARGET_GOOGLEIME_OVERRIDE_IME ?= true
+
+# It will display on the Setting-AboutPhone
+AVIUM_MAINTAINER := AlvesDevz
+
 ## Device identifier. This must come after all inclusions
 PRODUCT_NAME := lineage_m52xq
 PRODUCT_DEVICE := m52xq
